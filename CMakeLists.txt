@@ -43,7 +43,7 @@ set(SOURCES		jupyter_plugin.cpp)
 ################################################################################
 # The code below doesn't have to be changed (usually)
 ################################################################################
-cmake_minimum_required(VERSION 3.1)
+cmake_minimum_required(VERSION 3.1...4.4)
 
 project(UG_PLUGIN_${pluginName})
 
